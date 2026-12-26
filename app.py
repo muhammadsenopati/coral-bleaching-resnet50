@@ -701,41 +701,72 @@ elif page == "Confusion Matrix":
 # HALAMAN 7: TENTANG PENELITIAN
 # ============================================================
 else:
-    st.subheader("Tentang penelitian")
-    st.write(
-        "Penelitian ini membandingkan Cross-Entropy Loss dan Focal Loss pada "
-        "klasifikasi biner citra NOAA Coral Bleaching menggunakan ResNet-50."
+    st.subheader("Tentang Penelitian")
+
+    st.markdown(
+        """
+        Penelitian ini menggunakan model **ResNet-50** untuk mengenali citra
+        karang sehat dan karang yang mengalami pemutihan. Beberapa skenario
+        pengolahan citra serta dua fungsi loss—**Cross-Entropy** dan
+        **Focal Loss**—dibandingkan untuk mengetahui pengaruhnya terhadap
+        hasil klasifikasi.
+        """
     )
 
-    st.markdown("### Tujuan")
-    st.write(
-        "Mengevaluasi pengaruh fungsi loss dan skenario pengolahan data terhadap "
-        "kinerja klasifikasi karang keras sehat dan karang keras memutih."
-    )
+    st.markdown("---")
 
-    st.markdown("### Kelas klasifikasi")
-    st.write(
-        "- **CORAL:** citra karang keras sehat.\n"
-        "- **CORAL_BL:** citra karang keras memutih."
-    )
+    col1, col2 = st.columns(2)
 
-    st.markdown("### Evaluasi")
+    with col1:
+        st.markdown("### Tujuan penelitian")
+        st.write(
+            "Menilai pengaruh fungsi loss dan skenario pengolahan citra "
+            "terhadap kemampuan model dalam membedakan karang sehat dan "
+            "karang memutih."
+        )
+
+    with col2:
+        st.markdown("### Kategori yang dikenali")
+        st.markdown(
+            """
+            - **CORAL** — citra karang sehat.
+            - **CORAL_BL** — citra karang yang mengalami pemutihan.
+            """
+        )
+
+    st.markdown("---")
+
+    st.markdown("### Evaluasi model")
     st.write(
-        "Evaluasi meliputi Accuracy, Macro-Precision, Macro-Recall, Macro-F1, "
-        "AUC, metrik per kelas, dan confusion matrix. Macro-F1 digunakan untuk "
-        "melihat keseimbangan performa pada kedua kelas."
+        "Kinerja model dievaluasi menggunakan Accuracy, Macro-Precision, "
+        "Macro-Recall, Macro-F1, AUC, metrik untuk setiap kelas, dan "
+        "confusion matrix. Macro-F1 digunakan untuk melihat keseimbangan "
+        "performa model pada kedua kelas."
+    )
+    st.info(
+        "Nilai ringkasan konfigurasi merupakan rerata dari tiga seed "
+        "yang tersedia."
     )
 
     st.markdown("### Batasan penggunaan")
-    st.info(
-        "Dashboard ini merupakan sarana demonstrasi hasil penelitian dan "
-        "inferensi model pada citra masukan. Prediksi model tidak menggantikan "
-        "pengamatan lapangan, diagnosis ahli, segmentasi area karang, ataupun "
-        "pengukuran persentase pemutihan ekosistem."
+    st.write(
+        "Dashboard ini digunakan untuk menampilkan hasil penelitian dan "
+        "mencoba prediksi pada gambar. Hasil prediksi merupakan keluaran "
+        "model, sehingga tetap perlu ditinjau bersama pengamatan atau "
+        "penilaian ahli. Model mengklasifikasikan gambar, tetapi belum "
+        "menunjukkan area karang yang memutih atau mengukur luas "
+        "pemutihan."
     )
 
+    st.markdown("---")
+
     st.markdown("### Identitas penelitian")
-    st.write("Program Studi Informatika · Universitas Muhammadiyah Malang")
-    st.write(
-        "Penulis: Ken Irgi Putra Rudiansyah dan Muhammad Senopati Panotogomo"
+    st.markdown(
+        """
+        **Program Studi Informatika**  
+        Universitas Muhammadiyah Malang
+
+        **Penulis:** Ken Irgi Putra Rudiansyah dan Muhammad Senopati Panotogomo
+        """
     )
+
