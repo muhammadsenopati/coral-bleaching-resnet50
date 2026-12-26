@@ -1,0 +1,1 @@
+Letakkan S2_AUGMENT_CE_seed42.pth di folder ini untuk demo prediksi.

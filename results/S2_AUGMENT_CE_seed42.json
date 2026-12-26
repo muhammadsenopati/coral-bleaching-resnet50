@@ -1,0 +1,30 @@
+{
+  "scenario": "S2_AUGMENT",
+  "loss": "CE",
+  "seed": 42,
+  "best_epoch": 2,
+  "best_val_macro_f1": 0.8721105899256254,
+  "test_loss": 0.2960044792284981,
+  "test_accuracy": 0.8830670926517572,
+  "test_macro_f1": 0.8749815022649086,
+  "test_macro_precision": 0.8770327772160431,
+  "test_macro_recall": 0.8731225049250044,
+  "test_auc": 0.9428925324077453,
+  "CORAL_precision": 0.8998988877654196,
+  "CORAL_recall": 0.9137577002053389,
+  "CORAL_f1": 0.9067753438614367,
+  "CORAL_BL_precision": 0.8541666666666666,
+  "CORAL_BL_recall": 0.8324873096446701,
+  "CORAL_BL_f1": 0.8431876606683805,
+  "confusion_matrix": [
+    [
+      890,
+      84
+    ],
+    [
+      99,
+      492
+    ]
+  ],
+  "duration_min": 10.691867490609487
+}

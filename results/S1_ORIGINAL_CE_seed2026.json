@@ -1,0 +1,30 @@
+{
+  "scenario": "S1_ORIGINAL",
+  "loss": "CE",
+  "seed": 2026,
+  "best_epoch": 2,
+  "best_val_macro_f1": 0.8621858735526704,
+  "test_loss": 0.34453724359932797,
+  "test_accuracy": 0.8766773162939298,
+  "test_macro_f1": 0.866403139677708,
+  "test_macro_precision": 0.8747470641373081,
+  "test_macro_recall": 0.8603374713793834,
+  "test_auc": 0.9249627367389694,
+  "CORAL_precision": 0.8809756097560976,
+  "CORAL_recall": 0.9271047227926078,
+  "CORAL_f1": 0.9034517258629314,
+  "CORAL_BL_precision": 0.8685185185185185,
+  "CORAL_BL_recall": 0.7935702199661591,
+  "CORAL_BL_f1": 0.8293545534924844,
+  "confusion_matrix": [
+    [
+      903,
+      71
+    ],
+    [
+      122,
+      469
+    ]
+  ],
+  "duration_min": 10.69119525750478
+}

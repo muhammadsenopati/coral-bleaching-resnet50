@@ -1,0 +1,30 @@
+{
+  "scenario": "S3_CLAHE_AUG",
+  "loss": "Focal",
+  "seed": 123,
+  "best_epoch": 10,
+  "best_val_macro_f1": 0.8738163597262099,
+  "test_loss": 0.17204902641499004,
+  "test_accuracy": 0.8715654952076677,
+  "test_macro_f1": 0.8645569473095459,
+  "test_macro_precision": 0.8618324601962252,
+  "test_macro_recall": 0.8678743785113457,
+  "test_auc": 0.9340883269577543,
+  "CORAL_precision": 0.9081309398099261,
+  "CORAL_recall": 0.8829568788501027,
+  "CORAL_f1": 0.8953669963560645,
+  "CORAL_BL_precision": 0.8155339805825242,
+  "CORAL_BL_recall": 0.8527918781725888,
+  "CORAL_BL_f1": 0.8337468982630273,
+  "confusion_matrix": [
+    [
+      860,
+      114
+    ],
+    [
+      87,
+      504
+    ]
+  ],
+  "duration_min": 10.909775420029957
+}

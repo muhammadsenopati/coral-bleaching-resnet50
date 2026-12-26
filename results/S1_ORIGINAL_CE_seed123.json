@@ -1,0 +1,30 @@
+{
+  "scenario": "S1_ORIGINAL",
+  "loss": "CE",
+  "seed": 123,
+  "best_epoch": 15,
+  "best_val_macro_f1": 0.8697723757219692,
+  "test_loss": 0.7130438578490632,
+  "test_accuracy": 0.8837060702875399,
+  "test_macro_f1": 0.8757936507936508,
+  "test_macro_precision": 0.8774089410643657,
+  "test_macro_recall": 0.8743012052797436,
+  "test_auc": 0.9317830426972694,
+  "CORAL_precision": 0.9016227180527383,
+  "CORAL_recall": 0.9127310061601642,
+  "CORAL_f1": 0.907142857142857,
+  "CORAL_BL_precision": 0.853195164075993,
+  "CORAL_BL_recall": 0.8358714043993232,
+  "CORAL_BL_f1": 0.8444444444444444,
+  "confusion_matrix": [
+    [
+      889,
+      85
+    ],
+    [
+      97,
+      494
+    ]
+  ],
+  "duration_min": 10.681469635168712
+}

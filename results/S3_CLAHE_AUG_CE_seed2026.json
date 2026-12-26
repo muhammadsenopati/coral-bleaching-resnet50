@@ -1,0 +1,30 @@
+{
+  "scenario": "S3_CLAHE_AUG",
+  "loss": "CE",
+  "seed": 2026,
+  "best_epoch": 14,
+  "best_val_macro_f1": 0.876605036347982,
+  "test_loss": 0.6318393387067052,
+  "test_accuracy": 0.8945686900958466,
+  "test_macro_f1": 0.8867176344088852,
+  "test_macro_precision": 0.8911468441650139,
+  "test_macro_recall": 0.8830281046637273,
+  "test_auc": 0.936889586091162,
+  "CORAL_precision": 0.9032901296111665,
+  "CORAL_recall": 0.9301848049281314,
+  "CORAL_f1": 0.9165402124430957,
+  "CORAL_BL_precision": 0.8790035587188612,
+  "CORAL_BL_recall": 0.8358714043993232,
+  "CORAL_BL_f1": 0.8568950563746747,
+  "confusion_matrix": [
+    [
+      906,
+      68
+    ],
+    [
+      97,
+      494
+    ]
+  ],
+  "duration_min": 10.883416779836018
+}
